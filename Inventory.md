@@ -3,3 +3,4 @@
 - Laptop
 - Printer
 - Monitor
+- Scanner
