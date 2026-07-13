@@ -1,0 +1,5 @@
+# Inventory
+
+- Laptop
+- Printer
+- Monitor
